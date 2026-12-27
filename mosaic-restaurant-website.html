@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b18">
+  <meta name="description" content="Mosaic Restaurant & Cafe in Lusaka, Zambia. A welcoming place for good food, family time and memorable gatherings.">
+  <title>Mosaic Restaurant & Cafe | Lusaka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#171b18;--green:#263d32;--sage:#b7c4a8;--cream:#f5f1e8;--gold:#c9a96e;--muted:#6d756e;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} img{display:block;width:100%;object-fit:cover}
+    .topbar{background:var(--ink);color:#e9e5da;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.12em}
+    header{position:sticky;top:0;z-index:10;background:rgba(245,241,232,.95);backdrop-filter:blur(12px);border-bottom:1px solid #ded9ce}
+    .nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:"Playfair Display",serif;font-size:23px;font-weight:700;letter-spacing:.03em}.brand span{display:block;font:600 9px "DM Sans",sans-serif;letter-spacing:.25em;color:var(--muted);margin-top:2px}
+    .links{display:flex;gap:27px;font-size:13px;font-weight:600}.links a:hover{color:#8a6d3e}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:var(--green);color:white;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:.2s}
+    .btn:hover{background:#385846;transform:translateY(-1px)}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.65)}
+    .hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:white}
+    .hero-copy{padding:90px max(7vw,32px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
+    h1{font-size:clamp(46px,5.6vw,76px);line-height:1.05;margin:22px 0}.hero-copy p{max-width:440px;color:#d1d2ca;line-height:1.8;font-size:15px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.hero-image{min-height:500px;position:relative}
+    .hero-image img{height:100%;position:absolute;inset:0}.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,27,24,.2),transparent 40%)}
+    .rating{margin-top:30px;color:#e7e1d5;font-size:13px}.stars{color:#d8b66f;letter-spacing:3px;font-size:16px}
+    section{padding:90px 24px}.container{max-width:1120px;margin:auto}.intro{text-align:center;max-width:760px;margin:auto}.intro h2{font-size:clamp(34px,4vw,48px);margin:14px 0}.intro p{color:var(--muted);line-height:1.85}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}.feature{background:#fffdf8;padding:32px 28px;border:1px solid #e8e2d6}.feature .num{font-family:"Playfair Display";color:var(--gold);font-size:26px}.feature h3{font-size:23px;margin:14px 0 8px}.feature p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+    .menu-section{background:#e9e5da}.menu-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:35px}.menu-head h2{font-size:46px;margin:12px 0 0}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .dish{background:var(--cream);overflow:hidden}.dish img{height:210px;transition:transform .5s}.dish:hover img{transform:scale(1.04)}.dish-info{padding:20px}.dish-info h3{font-size:22px;margin:0 0 8px}.dish-info p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .note{font-size:12px;color:var(--muted);margin-top:20px}
+    .experience{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.experience img{height:500px}.experience h2{font-size:clamp(36px,4vw,50px);line-height:1.1;margin:14px 0}.experience p{color:var(--muted);line-height:1.9;font-size:14px}.checks{padding:0;list-style:none;margin:24px 0}.checks li{padding:10px 0;border-bottom:1px solid #ddd7ca;font-size:13px}.checks li:before{content:"✦";color:#a88951;margin-right:12px}
+    .gallery{background:var(--green);color:white}.gallery .intro p{color:#d0d7ce}.gallery-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:210px 210px;gap:12px;margin-top:38px}.gallery-grid img{height:100%;border-radius:2px}.gallery-grid img:first-child{grid-row:span 2}
+    .visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.visit h2{font-size:46px;margin:14px 0}.visit p{color:var(--muted);line-height:1.8}.details{margin:25px 0}.detail{padding:13px 0;border-bottom:1px solid #ded9ce;display:flex;gap:16px;font-size:13px}.detail strong{min-width:92px}.map-card{background:#d9dfd3;min-height:360px;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background-image:linear-gradient(rgba(38,61,50,.7),rgba(38,61,50,.7)),url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=80");background-size:cover;background-position:center;color:white}.map-card h3{font-size:32px;margin:0 0 10px}.map-card p{color:#e5e9e1}
+    footer{background:var(--ink);color:#e9e5da;padding:42px 24px}.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-inner p{font-size:12px;color:#aeb5ac}
+    .mobile-cta{display:none}
+    @media(max-width:760px){.links{display:none}.nav{padding:14px 18px}.hero{grid-template-columns:1fr}.hero-copy{padding:72px 26px 56px}.hero-image{min-height:340px}.features,.menu-grid{grid-template-columns:1fr}.menu-head{display:block}.menu-head .btn{margin-top:18px}.experience,.visit{grid-template-columns:1fr;gap:30px}.experience img{height:330px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery-grid img:first-child{grid-row:auto;grid-column:span 2}.footer-inner{display:block}.footer-inner .brand{margin-bottom:18px}section{padding:68px 20px}.mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--cream);padding:10px 14px;gap:10px;box-shadow:0 -4px 20px #0002}.mobile-cta a{flex:1}.mobile-cta .btn{padding:13px 10px}.map-card{min-height:280px}body{padding-bottom:62px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">A PLACE TO GATHER · EAT WELL · MAKE MEMORIES</div>
+  <header><nav class="nav">
+    <a class="brand" href="#home">MOSAIC<span>RESTAURANT &amp; CAFE</span></a>
+    <div class="links"><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#visit">Find Us</a></div>
+    <a class="btn" href="https://wa.me/260771036277?text=Hello%20Mosaic%20Restaurant%20%26%20Cafe%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Enquire / Book</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home" style="padding:0">
+      <div class="hero-copy">
+        <div class="eyebrow">Welcome to Mosaic · Lusaka</div>
+        <h1>Good food.<br>Beautiful moments.</h1>
+        <p>Come together over a memorable meal at Mosaic Restaurant &amp; Cafe — a welcoming dining spot for family time, relaxed catch-ups and special gatherings.</p>
+        <div class="hero-actions"><a class="btn" href="#menu">Explore the menu</a><a class="btn outline" href="#visit">Find our location</a></div>
+        <div class="rating"><span class="stars">★★★★★</span> &nbsp; 4.8 Google rating</div>
+      </div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85" alt="Warmly lit restaurant dining room"></div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="intro"><div class="eyebrow">The Mosaic experience</div><h2>More than a meal.<br>A place to belong.</h2><p>Whether you are meeting friends, enjoying time with family or bringing everyone together for a celebration, Mosaic offers a comfortable setting to slow down and enjoy the moment.</p></div>
+        <div class="features">
+          <article class="feature"><div class="num">01</div><h3>Come together</h3><p>A welcoming setting for family meals, friendly catch-ups and group gatherings.</p></article>
+          <article class="feature"><div class="num">02</div><h3>Relax and unwind</h3><p>Settle in, enjoy your meal and take in the restaurant’s warm atmosphere.</p></article>
+          <article class="feature"><div class="num">03</div><h3>Family friendly</h3><p>A kids’ play area and pool tables are highlighted by visitors as part of the experience.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-head"><div><div class="eyebrow">A taste of Mosaic</div><h2>Made for every craving.</h2></div><a class="btn" href="https://wa.me/260771036277?text=Hello%2C%20please%20could%20you%20share%20your%20latest%20menu%3F" target="_blank" rel="noopener">Ask for the full menu</a></div>
+        <div class="menu-grid">
+          <article class="dish"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Freshly prepared burger"><div class="dish-info"><h3>Restaurant favourites</h3><p>Explore satisfying mains and familiar favourites prepared for a relaxed dining experience.</p></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=800&q=80" alt="Fragrant biryani rice dish"><div class="dish-info"><h3>Rice &amp; biryani</h3><p>Rice dishes and biryani are among the food options mentioned by diners.</p></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Dessert selection"><div class="dish-info"><h3>Something sweet</h3><p>Finish your visit with a dessert. Ask the team about the available treats and specials.</p></div></article>
+        </div>
+        <p class="note">Menu descriptions are introductory. Please contact the restaurant for the current menu, availability and prices.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container experience">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1100&q=85" alt="Restaurant table set for a gathering">
+        <div><div class="eyebrow">Bring your people</div><h2>Make room for moments worth remembering.</h2><p>From a casual lunch to a get-together with your favourite people, Mosaic is a place to share good food and good company.</p><ul class="checks"><li>Family-friendly dining</li><li>Kids’ play area</li><li>Pool tables</li><li>Suitable for group enquiries</li></ul><a class="btn" href="https://wa.me/260771036277?text=Hello%20Mosaic%2C%20I%27d%20like%20to%20enquire%20about%20a%20group%20booking." target="_blank" rel="noopener">Plan a gathering</a></div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container"><div class="intro"><div class="eyebrow">A look around</div><h2>Settle into the atmosphere.</h2><p>A glimpse of the warm dining mood and shared moments that make eating out special.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=85" alt="Fine dining table setting">
+          <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=85" alt="Food served at a restaurant">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=85" alt="Restaurant bar and seating">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85" alt="Restaurant dining atmosphere">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container visit">
+        <div><div class="eyebrow">Visit Mosaic</div><h2>We’ll save you a seat.</h2><p>Find us on Beit Road, near Standard Chartered Bank, along Addis Ababa Drive in Lusaka.</p>
+          <div class="details">
+            <div class="detail"><strong>Address</strong><span>4622-2 Beit Road, Addis Ababa Drive, Lusaka, Zambia</span></div>
+            <div class="detail"><strong>Call</strong><a href="tel:+260771036277">+260 77 103 6277</a></div>
+            <div class="detail"><strong>Hours</strong><span>Hours vary by day. Please call ahead to confirm today’s closing time.</span></div>
+          </div>
+          <div class="hero-actions"><a class="btn" href="https://maps.app.goo.gl/5NFX7mXPoQcjT69e9" target="_blank" rel="noopener">Get directions</a><a class="btn" href="https://wa.me/260771036277?text=Hello%20Mosaic%2C%20I%27d%20like%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener">WhatsApp us</a></div>
+        </div>
+        <div class="map-card"><div><h3>Mosaic Restaurant &amp; Cafe</h3><p>Beit Road · Lusaka, Zambia</p><a class="btn" href="https://maps.app.goo.gl/5NFX7mXPoQcjT69e9" target="_blank" rel="noopener">Open in Google Maps</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><div><a class="brand" href="#home" style="color:white">MOSAIC<span style="color:#b7c4a8">RESTAURANT &amp; CAFE</span></a><p>Good food. Beautiful moments. Lusaka, Zambia.</p></div><div><a href="tel:+260771036277">+260 77 103 6277</a><p>© <span id="year"></span> Mosaic Restaurant &amp; Cafe</p></div></div></footer>
+  <div class="mobile-cta"><a class="btn" href="tel:+260771036277">Call</a><a class="btn" href="https://wa.me/260771036277?text=Hello%20Mosaic%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp</a></div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
